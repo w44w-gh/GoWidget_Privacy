@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - PoG+Companion</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #fafafa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            font-size: 1.8em;
+            margin-bottom: 8px;
+            color: #1a1a1a;
+        }
+        .app-name {
+            font-size: 1em;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .last-updated {
+            font-size: 0.9em;
+            color: #888;
+            margin-bottom: 30px;
+        }
+        h2 {
+            font-size: 1.3em;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            color: #1a1a1a;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 6px;
+        }
+        h3 {
+            font-size: 1.1em;
+            margin-top: 20px;
+            margin-bottom: 8px;
+            color: #333;
+        }
+        p {
+            margin-bottom: 12px;
+        }
+        ul {
+            margin: 8px 0 16px 24px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px 12px;
+            text-align: left;
+            font-size: 0.95em;
+        }
+        th {
+            background-color: #f5f5f5;
+            font-weight: 600;
+        }
+        .contact {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            .container { padding: 20px; }
+            h1 { font-size: 1.4em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>プライバシーポリシー</h1>
+        <p class="app-name">PoG+Companion（パッケージ名: jp.w44w.gowidget）</p>
+        <p class="last-updated">最終更新日: 2026年4月16日</p>
+
+        <p>本プライバシーポリシーは、PoG+Companion（以下「本アプリ」）をご利用いただく際に、どのような情報が取得・利用されるかについて説明するものです。本アプリをご利用いただくことで、本ポリシーに同意いただいたものとみなします。</p>
+
+        <h2>1. 本アプリの概要</h2>
+        <p>本アプリは、Pokémon GO Plus / Pokémon GO Plus+ のBluetooth接続状況を監視し、Pokémon GOのゲーム内アクティビティ（捕獲数・逃走数・ポケストップ回転数・アイテム取得数など）をウィジェットやオーバーレイで表示する非公式のユーティリティアプリです。</p>
+        <p>本アプリは、Niantic, Inc.、The Pokémon Company、または任天堂とは一切関係がありません。</p>
+
+        <h2>2. 取得する情報</h2>
+
+        <h3>2.1 ゲームプレイ統計データ（端末内のみ保存）</h3>
+        <p>本アプリは、以下のデータを端末内にのみ保存します。これらのデータが外部サーバーに送信されることはありません。</p>
+        <ul>
+            <li>セッションごとのアクション数（捕獲・逃走・スキャン・アイテム取得）</li>
+            <li>累計アクション数</li>
+            <li>接続時間・接続回数</li>
+            <li>日別・月別の統計データ</li>
+            <li>直近100件のアクティビティ履歴（タイムスタンプ・イベント種別・通知テキスト）</li>
+        </ul>
+
+        <h3>2.2 取得しない情報</h3>
+        <p>本アプリは、以下の情報を一切取得しません。</p>
+        <ul>
+            <li>氏名・メールアドレス・電話番号等の個人情報</li>
+            <li>位置情報</li>
+            <li>デバイスID・広告ID</li>
+            <li>写真・動画・音声</li>
+            <li>連絡先・通話履歴</li>
+            <li>Pokémon GO以外のアプリの通知内容</li>
+            <li>アカウント認証情報</li>
+        </ul>
+
+        <h2>3. 使用する権限</h2>
+        <table>
+            <tr>
+                <th>権限</th>
+                <th>用途</th>
+            </tr>
+            <tr>
+                <td>Bluetooth (BLUETOOTH_SCAN, BLUETOOTH_CONNECT)</td>
+                <td>Pokémon GO Plus / Plus+ デバイスの検出と接続状態の監視</td>
+            </tr>
+            <tr>
+                <td>通知へのアクセス (NotificationListenerService)</td>
+                <td>Pokémon GOアプリの通知からゲームイベントを読み取り</td>
+            </tr>
+            <tr>
+                <td>通知の表示 (POST_NOTIFICATIONS)</td>
+                <td>接続状態やイベント通知の表示</td>
+            </tr>
+            <tr>
+                <td>他のアプリの上に表示 (SYSTEM_ALERT_WINDOW)</td>
+                <td>オーバーレイによるリアルタイムステータス表示</td>
+            </tr>
+            <tr>
+                <td>フォアグラウンドサービス</td>
+                <td>バックグラウンドでのBluetooth接続監視</td>
+            </tr>
+            <tr>
+                <td>インターネット</td>
+                <td>広告の表示</td>
+            </tr>
+            <tr>
+                <td>起動時の実行 (RECEIVE_BOOT_COMPLETED)</td>
+                <td>端末再起動後のサービス自動再開</td>
+            </tr>
+        </table>
+
+        <h2>4. 第三者サービス</h2>
+
+        <p>本アプリは、Google AdMobを使用して広告を表示します。Google AdMobは、広告配信のために端末情報やアプリの使用状況に関する情報を収集する場合があります。詳細は <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Googleプライバシーポリシー</a> をご確認ください。</p>
+
+        <h2>5. データの保存と管理</h2>
+        <ul>
+            <li><strong>保存場所:</strong> すべてのゲームプレイデータは端末内（SharedPreferences）にのみ保存されます。</li>
+            <li><strong>保存期間:</strong> アプリをアンインストールするか、端末の設定からアプリデータを消去するまで保持されます。</li>
+            <li><strong>バックアップ:</strong> Androidの自動バックアップ機能が有効な場合、ゲーム統計データがGoogleクラウドにバックアップされる場合があります。</li>
+            <li><strong>履歴データ:</strong> アクティビティ履歴は直近100件まで保持され、古いデータは自動的に削除されます。</li>
+        </ul>
+
+        <h2>6. データの削除</h2>
+        <p>以下の方法で、本アプリが保存したデータをすべて削除できます。</p>
+        <ul>
+            <li>端末の「設定」→「アプリ」→「PoG+Companion」→「ストレージ」→「データを消去」</li>
+            <li>本アプリをアンインストール</li>
+        </ul>
+
+        <h2>7. 子どものプライバシー</h2>
+        <p>本アプリは、13歳未満の子どもから意図的に個人情報を収集することはありません。13歳未満の方が本アプリを利用する場合は、保護者の監督の下でご利用ください。</p>
+
+        <h2>8. セキュリティ</h2>
+        <p>本アプリは、ゲームプレイ統計のみを端末内に保存し、外部サーバーへの個人情報の送信は行いません。ただし、端末自体のセキュリティについては、ご利用者様ご自身で適切に管理してください。</p>
+
+        <h2>9. プライバシーポリシーの変更</h2>
+        <p>本ポリシーは、必要に応じて更新されることがあります。重要な変更がある場合は、アプリ内またはアプリストアのページにてお知らせします。最新のポリシーは常にこのページでご確認いただけます。</p>
+
+        <h2>10. お問い合わせ</h2>
+        <div class="contact">
+            <p>本プライバシーポリシーに関するご質問やお問い合わせは、以下までご連絡ください。</p>
+            <p><strong>メール:</strong> w44w.black.and.white@gmail.com</p>
+        </div>
+    </div>
+</body>
+</html>
